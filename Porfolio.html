@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mark Vilrenson Ballester | IT Portfolio</title>
+  <style>
+    :root {
+      --bg-color:#121212;
+      --text-color:#eee;
+      --card-bg:rgba(30,30,30,0.85);
+      --accent:#e67e22;
+      --header-bg:linear-gradient(135deg, rgba(0,0,0,0.9), rgba(34,34,34,0.9));
+    }
+    body {
+      font-family:'Segoe UI', Arial, sans-serif;
+      margin:0; padding:0;
+      background: url('abstract-tech.jpg') center center / cover no-repeat fixed;
+      color:var(--text-color);
+      display:flex;
+    }
+    header {
+      background:var(--header-bg);
+      color:#fff;
+      width:280px;
+      min-height:100vh;
+      position:fixed;
+      top:0; left:0;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      padding:20px;
+      box-shadow:2px 0 10px rgba(0,0,0,0.5);
+    }
+    header img {
+      width:280px; height:380px;
+      border-radius:0;
+      border:4px solid #fff;
+      margin-bottom:20px;
+    }
+    header h1, header p {
+      text-align:center;
+      margin:5px 0;
+    }
+    nav {
+      margin-top:20px;
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+    }
+    nav a {
+      color:#fff;
+      text-decoration:none;
+      font-weight:bold;
+      transition:color 0.3s ease;
+    }
+    nav a:hover { color:var(--accent); }
+    main {
+      margin-left:280px;
+      flex:1;
+      padding:40px 20px;
+    }
+    section {
+      padding:40px 20px;
+      max-width:1000px;
+      margin:auto;
+      background:var(--card-bg);
+      margin-bottom:30px;
+      border-radius:8px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.5);
+      transition:transform 0.3s ease, background 0.3s ease;
+    }
+    section:hover { transform:translateY(-5px); }
+    .skills, .experience {
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+      gap:20px;
+    }
+    .skills div, .experience div {
+      background:rgba(42,42,42,0.8);
+      padding:15px;
+      border-radius:6px;
+      transition:background 0.3s ease, box-shadow 0.3s ease;
+    }
+    .skills div:hover { background:rgba(58,58,58,0.9); }
+    .experience div:hover { box-shadow:0 6px 15px rgba(0,0,0,0.7); }
+    .gallery {
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));
+      gap:15px;
+    }
+    .gallery img {
+      width:100%;
+      height:200px;
+      object-fit:cover;
+      border-radius:8px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.5);
+      transition:transform 0.3s ease;
+      cursor:pointer;
+    }
+    .gallery img:hover {
+      transform:scale(1.05);
+    }
+    /* Lightbox styles */
+    .lightbox {
+      display:none;
+      position:fixed;
+      z-index:2000;
+      left:0; top:0;
+      width:100%; height:100%;
+      background:rgba(0,0,0,0.8);
+      justify-content:center;
+      align-items:center;
+    }
+    .lightbox img {
+      max-width:90%;
+      max-height:90%;
+      border-radius:8px;
+      box-shadow:0 4px 20px rgba(0,0,0,0.9);
+    }
+    #contact a {
+      color:var(--text-color);
+      text-decoration:none;
+      font-weight:bold;
+      transition:color 0.3s ease;
+    }
+    #contact a:hover { color:var(--accent); }
+    footer {
+      background:rgba(0,0,0,0.9);
+      color:#fff;
+      text-align:center;
+      padding:20px;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <img src="MarkFormal.jpg" alt="Mark Vilrenson Ballester">
+  <h1>Mark Vilrenson Ballester</h1>
+  <p>IT Support & Microsoft 365 Specialist</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#Key Qualifications">Key Qualifications</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#accomplishments">Accomplishments</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Bachelor of Science in Information Technology graduate with over 10 years of experience in IT support, customer service, and Microsoft ecosystem solutions. Adept at troubleshooting, system configuration, and end-user support across Windows, Office 365, and Microsoft 365 environments. Skilled in client engagement and data analysis to improve service delivery, optimize solutions, and strengthen customer relationships. Recognized for reliability, adaptability, and strong communication skills in both technical and customer-facing roles. Consistently promoted for performance excellence and leadership in high-pressure environments..</p>
+  </section>
+
+  <section id="Key Qualifications">
+    <h2>Key Qualifications</h2>
+
+    <ul>
+      <li>✅ Bachelor’s degree in IT (STI College)</li>
+      <li>✅ 10+ years of IT support and customer service experience (Convergys/Concentrix, Rhipe/Crayon)</li>
+      <li>✅ 2+ years of technical support for Microsoft Windows and Office 365</li>
+      <li>✅ 1+ year of direct end-user support with proven issue resolution</li>
+      <li>✅ Strong knowledge of Windows OS; basic familiarity with Mac OS</li>
+      <li>✅ Hardware/software troubleshooting and installation expertise</li>
+      <li>✅ Networking fundamentals: IP addressing, Wi-Fi setup, domain hosting, TXT/MX record configuration</li>
+      <li>✅ Skilled in smartphone/tablet basics and application setup</li>
+      <li>✅ Excellent verbal, written, and interpersonal communication skills</li>
+
+    </ul>
+
+
+  </section>
+
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+
+	<div><strong>Operating Systems:</strong> Windows (all versions), Mac OS (basic navigation)</div>
+	<div><strong>Applications:</strong> Microsoft Office Suite (Word, Excel, PowerPoint, Outlook, Access, OneNote, Visio), Adobe Photoshop, Dreamweaver, Flash</div>
+	<div><strong>Microsoft Ecosystem:</strong> Office 365, Microsoft 365 Admin Center, Azure, Dynamics</div>
+	<div><strong>Networking & Email Systems:</strong> Exchange setup, domain hosting/removal, TXT/MX records, email migration</div>
+	<div><strong>Programming/Web Development:</strong> PHP, HTML, CSS, JavaScript, MySQL, Visual Basic (6.0–10.0), Java, ASP, jQuery, Ajax</div>
+	<div><strong>Troubleshooting:</strong> Hardware/software diagnostics, installation/uninstallation (manual & automated), BIOS/in-place upgrades</div>
+	<div><strong>Data Analysis:</strong> Customer usage data, support metrics, trend identification, reporting for process improvement</div>
+	<div><strong>Training & Mentorship:</strong> Conducted workshops on Microsoft applications, web development, and IT fundamentals</div>
+	<div><strong>Soft Skills:</strong> Team collaboration, multitasking, problem-solving, adaptability, customer relationship management</div>
+
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="experience">
+      <div>
+        <h3>Concentrix (2022 – Present)</h3>
+        <p>Commercial Microsoft 365 Sales & Retention SME</p>
+        <ul>
+  
+          <li>Increased customer retention rates by 15% through proactive issue resolution and personalized support.</li>
+          <li>Consistently ranked among the top 5 SMEs for performance and customer satisfaction scores.</li>
+          <li>Analyzed large volumes of client usage data to identify trends, optimize solutions, and recommend tailored Microsoft 365 packages, resulting in a 20% increase in upsell opportunities.</li>
+          <li>Collaborated directly with clients to resolve complex technical issues, ensuring high-quality customer experience.</li>
+          <li>Mentored junior staff, improving team productivity and reducing onboarding time.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Rhipe / Crayon (2022)</h3>
+        <p>Microsoft Support Ambassador</p>
+        <ul>
+
+          <li>Resolved 95% of support tickets within SLA, improving client satisfaction and reducing escalations.</li>
+          <li>Delivered training sessions on Microsoft ecosystem troubleshooting, reducing onboarding time by 30%.</li>
+
+        </ul>
+      </div>
+
+     <div>
+        <h3>Convergys (2015 – 2022) </h3>
+        <p>Microsoft Support Advocate (Technical and Sales</p>
+        <ul>
+
+          <li>MS Windows Technical Support Representative → SME</li>
+          <li>MS Office 365 Technical Support Representative → SME → Sr. SME</li>
+          <li>Handled 100+ technical support cases weekly with a 90% first-call resolution rate.</li>
+          <li>Conducted in-depth analysis of customer support data to identify recurring issues, leading to process improvements that reduced repeat calls by 25%.</li>
+          <li>Partnered with clients to understand business needs and provide customized IT solutions, strengthening long-term relationships.</li>
+          <li>Developed troubleshooting guides that reduced average handling time by 20%.</li>
+          <li>Promoted multiple times due to strong performance and leadership.</li>
+
+
+        </ul>
+      </div>
+
+     <div>
+        <h3>Linxprovi8 Training & Tutorial Services (2014 – 2015) </h3>
+        <p> OJT Trainee</p>
+        <ul>
+
+
+          <li>Teaching computer essentials, Microsoft applications, and web development basics.</li>
+          <li>Delivered training to 200+ students with a 95% positive feedback rating.</li>
+          <li>Designed course materials that improved student pass rates by 25%.</li>
+
+
+
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <p>Bachelor of Science in Information Technology, STI College (2011 – 2015)</p>
+  </section>
+
+  <section id="accomplishments">
+    <h2>Accomplishments</h2>
+    <ul>
+
+      <li>Consistently ranked among top performers in Microsoft 365 support and retention./li>
+      <li>Increased upselling opportunities by 20% through data-driven client analysis./li>
+      <li>Reduced repeat customer calls by 25% by identifying recurring issues and implementing process improvements./li>
+      <li>Trained and mentored new hires, cutting onboarding time by 30%./li>
+      <li>Trained 200+ students with 95% satisfaction rating</li>
+      <li>Delivered IT training to 200+ students with a 95% satisfaction rating./li>
+      <li>Achieved multiple promotions from Technical Support Representative to Senior SME due to strong performance and leadership/li>
+
+    </ul>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="Image1.jpg" alt="Project 1">
+      <img src="Image2.jpg" alt="Project 2">
+      <img src="Image3.jpg" alt="Project 3">
+      <img src="Image4.jpg" alt="Project 4">
+      <img src="Image5.jpg" alt="Project 5">
+      <img src="Image6.jpg" alt="Project 6">
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>📍 Marikina City</p>
+    <p>📞 <a href="tel:09092499995">0909-249-9995</a></p>
+    <p>✉️ <a href="mailto:markvilrensonballester@outlook.com">markvilrensonballester@outlook.com</a></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Mark Vilrenson Ballester</p>
+  </footer>
+</main>
+
+<!-- Lightbox container -->
+<div class="lightbox" id="lightbox">
+  <img src="" alt="Expanded view">
+</div>
+
+<script>
+  const galleryImages = document.querySelectorAll('.gallery img');
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = lightbox.querySelector('img');
+
+  galleryImages.forEach(img => {
+    img.addEventListener('click', () => {
+      lightbox.style.display = 'flex';
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+    });
+  });
+
+  lightbox.addEventListener('click', () => {
+    lightbox.style.display = 'none';
+  });
+</script>
+</body>
+</html>
